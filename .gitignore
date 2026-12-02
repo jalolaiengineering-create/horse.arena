@@ -26,3 +26,6 @@ desktop.ini
 # Loglar va vaqtinchalik fayllar
 *.log
 *.tmp
+
+.vercel
+.env*

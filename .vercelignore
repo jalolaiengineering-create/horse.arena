@@ -1,0 +1,8 @@
+# Saytga kerak bo'lmagan fayllar (Vercel'ga yuklanmaydi)
+.claude
+.gitignore
+README.md
+bot-sozlash.md
+worker.js
+.vercel
+.env*
