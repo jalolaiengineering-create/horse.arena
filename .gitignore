@@ -1,0 +1,28 @@
+# Maxfiy ma'lumotlar (bot tokeni va boshqalar)
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+
+# Cloudflare Worker / Node vaqtinchalik fayllari
+.wrangler/
+node_modules/
+npm-debug.log*
+
+# Claude Code shaxsiy sozlamalari
+.claude/settings.local.json
+
+# Tizim fayllari
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Muharrir sozlamalari
+.vscode/
+.idea/
+*.swp
+
+# Loglar va vaqtinchalik fayllar
+*.log
+*.tmp
